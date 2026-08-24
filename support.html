@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support - Tide Table: Offline Tides</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.7; }
+    h1 { color: #0B7075; }
+    h2 { color: #0B7075; margin-top: 34px; }
+    h3 { color: #21272D; margin-top: 26px; font-size: 17px; }
+    p { margin: 12px 0; }
+    ul { margin: 12px 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: #0B7075; }
+    .date { color: #888; font-size: 14px; }
+    .contact { background: #F4F7FA; border-left: 4px solid #0B7075; padding: 14px 18px; margin: 26px 0; }
+    .safety { border: 2px solid #99490C; border-radius: 8px; background: #FDF6EE; padding: 16px 18px; margin: 26px 0; }
+    .safety h2 { margin-top: 0; color: #99490C; }
+    .nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid #C8CFD7; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Support</h1>
+  <p class="date">Updated: 17 August 2026</p>
+  <p><strong>Tide Table: Offline Tides</strong> gives you tide predictions for United States tide stations with no internet connection, ever. The whole NOAA station catalogue is bundled inside the App, and every prediction is computed on your phone from published harmonic constants. You buy it once, up front, and everything in it is available from the first launch. There are no ads, no subscription, no in app purchase and no account.</p>
+
+  <div class="contact">
+    <p style="margin:0">Need a hand, or found something wrong? Write to <strong>info@busiweb.nl</strong>. A person reads that address. Please include your device, the App version from the About screen, and the station name and ID if your question is about a particular station.</p>
+  </div>
+
+  <h2>What The App Does</h2>
+  <ul>
+    <li>A scrubbable tide curve for the day, with a marker on the present moment showing the current height and whether the water is rising or falling.</li>
+    <li>Full high and low water tables, with time and height, for the day, the week or further ahead.</li>
+    <li>The complete catalogue of United States NOAA tide prediction stations, both reference and subordinate, bundled offline.</li>
+    <li>Your choice of chart datum, feet or metres, and a twelve or twenty four hour clock.</li>
+    <li>A daylight mode built for reading the screen in direct sun.</li>
+  </ul>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>Why is the time or height slightly different from the printed tide table on the dock?</h3>
+  <p>Two separate reasons, and it is worth knowing which one you are looking at.</p>
+  <p>The first is real and unavoidable. Harmonic prediction is astronomy. It models the pull of the moon and the sun on the water, and nothing else. It does not model weather. A strong onshore wind, a deep low pressure system, unusual river discharge or a storm surge will push the real water above or below the prediction, and the turn can arrive early or late. This affects every harmonic prediction equally, including the official NOAA one and the table taped to the harbourmaster's window. Differences of one to two feet, and of half an hour or more, happen in real conditions. No offline app can tell you otherwise.</p>
+  <p>The second is us, and it is small. Our prediction is not identical to NOAA's own. See "How accurate is this app?" below for the measured figures. So if the App and the printed table differ by more than a few minutes, the cause is almost certainly one of the ones below, not the engine.</p>
+  <p>Check these before concluding something is wrong:</p>
+  <ul>
+    <li><strong>Different station.</strong> A table on a dock is often for the nearest reference station, which can be many miles and a long time offset away from the one you have selected.</li>
+    <li><strong>Different datum.</strong> Heights only mean something relative to a zero. See the next question.</li>
+    <li><strong>Daylight saving.</strong> The App uses your device's clock and time zone. A printed table may be in standard time all year.</li>
+  </ul>
+
+  <h3>How accurate is this app?</h3>
+  <p>Two different numbers, because they answer two different questions.</p>
+  <p>Against NOAA's own published predictions, on the five reference stations used to validate the prediction engine, the mean timing error for high and low water is under two minutes, the worst timing error at a well defined turn is 5.2 minutes, and the worst height error is 1.51 percent of that day's tidal range.</p>
+  <p>Across a stratified sample of the whole catalogue, running the same code the app runs, 96.7 percent of checks pass. The worst timing error anywhere in that sample is 15.5 minutes and the worst height error is 6.07 percent of the day's range, which is 24 millimetres of water. Every station that misses agrees with NOAA to better than 5.2 centimetres of water at every point across three days, and typically to better than 1.6 centimetres.</p>
+  <p>Where it is at its best: coastal stations with a normal tidal range. Atlantic and Hawaii stations pass at 100 percent, Pacific at 98 percent.</p>
+  <p>Where it degrades: stations whose whole daily range is under half a metre, and diurnal stations on days when the lunar declination is near zero and the daily range collapses to a fraction of normal. Alaska, the Aleutians, parts of the Gulf and the Caribbean. On those days the height is still right to a centimetre or two; it is the exact minute of the turn that loses precision.</p>
+  <p>Why the minute of a turn is the weaker number. Around a high or a low the water is barely moving, and on a flat turn it can move less than a millimetre over the half hour either side. The height is right; the minute at which a nearly flat curve bottoms out is not a sharply defined quantity, for us or for NOAA. If the curve on screen looks flat around the turn, treat the time as approximate and give yourself a margin. If it looks steep, the time is good to a few minutes.</p>
+  <p>And the thing none of these numbers cover. All of the above is how well we reproduce NOAA's astronomical prediction. Neither our prediction nor NOAA's accounts for weather. See below.</p>
+
+  <h3>What is a datum, and why does MLLW matter?</h3>
+  <p>A tide height is a height above something, and that something is the datum. It is the zero line the number is measured from. Change the datum and every height changes, even though the water has not moved.</p>
+  <p>The default is MLLW, mean lower low water: the average of the lower of the two daily low waters over a nineteen year period. It matters because it is the chart datum for United States waters. Depths printed on a nautical chart are measured from it, so chart depth plus the App's height gives you the water you actually have under the keel. It is also what NOAA's tide tables publish against, which is why comparisons are apples to apples only when both sides use it.</p>
+  <p>The other datums are there because different jobs want a different zero. MSL, mean sea level, is the average water level and is the natural reference for shoreline and elevation work. MHHW, mean higher high water, is the average of the higher daily high waters and is the useful zero for flooding and for bridge or overhead clearance thinking. If you are not sure which you need, leave it on MLLW. Whichever you choose, the App shows the active datum next to the height so you always know what the number is measured from.</p>
+
+  <h3>Why are some stations called "subordinate"?</h3>
+  <p>NOAA publishes two kinds of station. A <strong>reference</strong> station has enough long term observation behind it to have its own set of published harmonic constants and its own tidal datums. The App predicts those directly, by summing the constants for the moment you are looking at.</p>
+  <p>A <strong>subordinate</strong> station has no constants of its own. NOAA instead publishes a nominated reference station plus four corrections: a time offset for high water, a separate time offset for low water, and height corrections for each. Most stations in the country are subordinate, and that is normal rather than second rate. It simply means fewer years of continuous measurement at that exact spot.</p>
+  <p>The App follows NOAA's published procedure properly: it derives the highs and lows at the reference station, applies each correction to the matching event, and then rebuilds a continuous curve through the corrected turning points. This matters, because applying one average offset to the whole reference curve, which is the shortcut, puts the highs and lows in the wrong places whenever the two time offsets differ, and they usually do. A subordinate prediction is inherently a little coarser than a reference one, particularly in the shape of the curve between the turns, but the times and heights of the highs and lows are the published method's own answer.</p>
+
+  <h3>What does the App do without signal?</h3>
+  <p>Everything. There is no reduced offline mode, because there is no online mode. The App never makes a network request, not on first launch and not afterwards. The station catalogue, the harmonic constants, the offsets and the datums all ship inside the download, and predictions are computed on your phone. Put the phone in airplane mode, take it out to a flat with no bars, and scroll to any date you like, past or future. Nothing will spin and nothing will fail to load.</p>
+
+  <h3>How do I get the App back on a new or reset device?</h3>
+  <p>Install it again from the store, signed in to the same Apple Account or Google account you bought it with. The App is paid once, up front, so the purchase is held in that account's purchase history and reinstalling costs nothing further. There is no unlock to restore and no restore button in the App, because there is nothing inside the App that is ever locked.</p>
+  <p>If the store asks you to pay again, you are almost certainly signed in with a different account than the one that bought it. Check the account first. Family Sharing on the App Store and Google Play family library also cover a paid app if you have those enabled. Purchases are held by Apple and Google, not by us, so we cannot look one up or grant a copy. If it still will not reinstall after checking the account, write to us with your device and App version and we will help you work out what is happening.</p>
+  <p>Your saved stations and settings live on the device rather than in an account, so a new device starts with the default list unless your own operating system backup restores the App's data.</p>
+
+  <h3>How do I get a refund?</h3>
+  <p>Refunds are handled by the store, because the store took the payment. For the App Store, use <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. For Google Play, use the order history in Google Play or Google Play Help. We never receive your payment and have no way to return it.</p>
+
+  <h3>How do I report a wrong station?</h3>
+  <p>Please do. Write to <strong>info@busiweb.nl</strong> with:</p>
+  <ul>
+    <li>The station name and its ID, both shown under the station name in the App.</li>
+    <li>The date and time of the event that looked wrong, and your time zone.</li>
+    <li>What the App said, and what you believe the correct figure is, plus where that figure came from.</li>
+    <li>The datum you had selected.</li>
+  </ul>
+  <p>That is enough for us to reproduce it exactly. If the difference is genuinely the engine, we will fix it and say so. If it is the bundled dataset being out of date, we will refresh it in the next update. If it is a subordinate station whose published offsets are simply coarse, we will tell you that honestly rather than pretend otherwise.</p>
+
+  <h3>Why is a station I want missing?</h3>
+  <p>The dataset covers stations for which NOAA publishes tide predictions in the United States and its territories, which includes Alaska, Hawaii, Puerto Rico, the US Virgin Islands, Guam, American Samoa and the Northern Mariana Islands. It does not cover other countries. If NOAA does not publish a prediction station somewhere, the App has nothing to compute from there. The nearest station along the same stretch of coast is usually the right substitute, but be aware that a few miles can shift a tide time considerably in a river or a narrow inlet.</p>
+
+  <h3>Does the App need my location?</h3>
+  <p>No. Location is optional and is used only to sort the station list so the nearest stations come first. The coordinates stay in memory on your phone, are never saved and are never sent anywhere, because the App has no network connection. Decline the permission and everything still works; you find stations by search or by browsing instead. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h3>Does the App show tidal currents or slack water?</h3>
+  <p>No. It predicts water level only. Tidal currents are a separate NOAA product with separate stations, and slack water does not line up with high or low water in most places. Do not read a high or low water time in this App as a slack water time.</p>
+
+  <div class="safety">
+    <h2>Safety</h2>
+    <p>Tide predictions here are astronomical harmonic predictions. They do not account for storm surge, wind setup, barometric pressure or other meteorological effects, and actual water levels can differ significantly from any prediction. <strong>Do not use this App as the sole basis for navigation, or for any decision affecting safety of life or property.</strong> Use official charts, official tide tables, local observations and current marine forecasts, and your own judgement. Full wording is in the <a href="terms.html">Terms of Use</a>.</p>
+  </div>
+
+  <h2>Data Source</h2>
+  <p>Tide data is from NOAA CO-OPS and is a United States Government work in the public domain, used with attribution. This App is not affiliated with or endorsed by NOAA or the National Ocean Service.</p>
+
+  <h2>Contact</h2>
+  <p>Support, bug reports, station corrections and anything else: <strong>info@busiweb.nl</strong>. We usually reply within a couple of working days.</p>
+
+  <p class="nav"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
+</body>
+</html>
